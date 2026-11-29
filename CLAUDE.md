@@ -124,6 +124,13 @@ numbers in here or anywhere in the repo.
   that same turn, before any other tool call. Every reply that day ends with the video post's link on its own line (X
   shows the video under the reply) and carries no site link beside it. A test copy of the ad's mp4 sits in his
   Grok library.
+  Then (11:01 am, angry): I had HELD the 9:13 and 10:23 replies waiting for the video post. "you could've posted
+  other shit tho". Rule: a missing extra never holds the main job. Post the reply without it and add the extra once
+  it exists. Three replies went out at 11:05-11:10 (big traders' and a crypto voice's posts, all under 30 minutes old).
+  PANE: before typing into X, check that the editor really has focus (document.activeElement inside
+  [data-testid=tweetTextarea_0]). Once, a click on the reply box's ref landed after the page had moved, and the
+  typed text went to the page. X's keyboard shortcuts (l like, b bookmark, u mute, x block, n new post) only failed
+  to fire because no post was focused. Order: scroll_to the ref, click it, check focus, then type.
 
 - Nov 27 (12:27 pm, furious, two screenshots of an email): the payment partner's reviewer had written back: greeting
   the team by the OLD name, saying the new address "isn't currently active" so they cannot review it, quoting our form
