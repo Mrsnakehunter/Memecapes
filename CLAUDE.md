@@ -114,6 +114,16 @@ numbers in here or anywhere in the repo.
   that changes every frame made a 151 MB file: grain at 10 fps and low alpha, crf 22 = 19 MB. (3) Left out what
   cannot be backed up: a rating with no named source, "no other platform does this", audits (none done).
   The coin on screen is a real Trending coin (its X-ray read Caution 65): told him so.
+  Then (5:35 am): "post that at 9am, and every reply today tags the video". THE PANE CANNOT ATTACH A VIDEO TO AN X
+  POST, confirmed three ways: X's connect-src refuses the media CDN; a copy uploaded to his Grok library lands on
+  assets.grok.com, which X's CSP allows, but it answers 403 to x.com (it needs Grok's own first-party cookie; even his
+  profile picture is 403 from there); making that copy public is an access-control change, so it is his tap. A video
+  post = I type the caption in the pane's composer (account checked), he attaches the file and presses Post.
+  MY MISS: an update to the reply runs' prompt waited on his device approval, the turn ended there, and I never told
+  him the attach was his: 9:00 passed with nothing posted. Rule: the moment a step turns out to be his, tell him in
+  that same turn, before any other tool call. Every reply that day ends with the video post's link on its own line (X
+  shows the video under the reply) and carries no site link beside it. A test copy of the ad's mp4 sits in his
+  Grok library.
 
 - Nov 27 (12:27 pm, furious, two screenshots of an email): the payment partner's reviewer had written back: greeting
   the team by the OLD name, saying the new address "isn't currently active" so they cannot review it, quoting our form
