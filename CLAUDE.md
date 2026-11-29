@@ -101,6 +101,20 @@ numbers in here or anywhere in the repo.
 
 ## Task log (newest first): what was asked, what we learned
 
+- Nov 29 (4 am): a 20-25 s X ad for the new app ("raw, defiant: spent thousands, team betrayed me, shipped it
+  myself"; X-Ray, Buy/Sell/Burn, Safe Buy, holder map, Practice). Delivered a finished 24 s 1080x1080 MP4 (Higgsfield
+  media link) + a zip (timeline HTML, render.js, music.py, README with captions/VO/capture list).
+  HOW: everything in the Higgsfield sandbox (it reaches the live site; 1 CPU). Playwright phone captures, signed out,
+  390x844 @2x, from /trade?q=<mint>: the coin sheet, X-ray card, Holders map (WebGL renders there), the buy sheet's Buy
+  and Burn tabs (quote + Safe Buy show signed out), Practice switched on, /radar, /launch. One HTML page whose
+  setFrame(t) draws every layer; render.js screenshots each frame into ffmpeg (~8 fps). Music synthesised in numpy at
+  160 BPM so every cut sits on a bar (1.5 s); a breath of silence before the drop.
+  Lessons: (1) binaries cannot come back through tool output (it truncates and floods the context): compose where
+  the assets are and deliver by media_upload (mp4 = video, zip = file, permanent cloudfront links). (2) A grain layer
+  that changes every frame made a 151 MB file: grain at 10 fps and low alpha, crf 22 = 19 MB. (3) Left out what
+  cannot be backed up: a rating with no named source, "no other platform does this", audits (none done).
+  The coin on screen is a real Trending coin (its X-ray read Caution 65): told him so.
+
 - Nov 27 (12:27 pm, furious, two screenshots of an email): the payment partner's reviewer had written back: greeting
   the team by the OLD name, saying the new address "isn't currently active" so they cannot review it, quoting our form
   ("you mentioned the app is live at [the old pit address] and will move to [the new one] at launch"), and asking
