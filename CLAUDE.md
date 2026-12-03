@@ -101,6 +101,94 @@ numbers in here or anywhere in the repo.
 
 ## Task log (newest first): what was asked, what we learned
 
+- Dec 3 (12:35 - 2 pm): "is there any tech we can use to link telegrams or do we have private messaging or dm's or
+  can we make group chats and calling ?", then "go ahead and start working on all of the dm and group chat and stuff",
+  then (mid-build) "explain to me everything we just built" and "explain it so i can send to someone in one copy paste
+  message". Pit branch `chat` (b791dea..d591673, PREVIEW ONLY: nothing merged, no SQL run, off on the live site).
+  WHAT: Messages = direct messages, groups (50 people), one holders' room per coin; plus Telegram alerts (a wallet
+  links a Telegram chat with a one-use code). Rules he was told and that are now tested: someone you don't follow
+  reaches you only as a REQUEST (one message until accepted; turning it down is never reported; "waiting" and "turned
+  down" read the same to the sender); no links, no typed addresses, no seed-phrase or private-key talk anywhere; scam
+  words refused in a first message only; a coin travels as a CARD (never in a request, never in a room); no pictures or
+  files; a room checks the chain at the door and every 10 minutes and is quiet by default; a Telegram alert says who
+  wrote and where, never the text. Messages are stored on the server and are NOT end-to-end encrypted: never call
+  them encrypted (Privacy and Terms on the branch say so).
+  FILES: lib/chatlogic.ts (the rules, no imports), lib/chatdb.ts (every read and write; everything outside the
+  database comes in through a ctx object), lib/chatctx.ts, app/api/chat + /thread, lib/chat.ts (list, calls, the
+  switch to example chats), lib/useThread.ts (the open chat: a light "anything new?" every 2.5 s, 5 s when quiet),
+  lib/chatDemo.ts (example chats for previews), components/chat/*, app/messages/*; lib/tglogic.ts, lib/tgflow.ts,
+  lib/tgbot.ts, /api/telegram/link, /api/webhooks/telegram (under /api/webhooks/ so the middleware's same-origin rule
+  lets Telegram in), components/TelegramCard.tsx; supabase/chat.sql (5 private tables) + telegram.sql (2);
+  scripts/fakedb.mjs + chat.test.mjs (141 checks) + telegram.test.mjs (57), run by scripts/radar-test.sh.
+  SWITCHES: NEXT_PUBLIC_CHAT=on for the live site (previews always show it); TELEGRAM_ALERTS_TOKEN = a NEW bot made
+  for alerts only (an existing bot pointed at a webhook stops answering wherever it runs). The go-live steps and the
+  calling prices are in the Pit repo's private launch file.
+  HOW IT WENT: one answer at once with the order; the first cut's link 30 minutes after "go ahead", sent BEFORE my
+  own check of it; four pushes, four builds green first time; each of his two "explain" messages answered within two
+  minutes while the build went on (the copy-paste one as plain text in a copy card: he forwards things).
+  LESSONS:
+  (1) TYPE-CHECK WITH NO node_modules: a scratch tsconfig + two small stand-in type files (react: the hooks and a JSX
+  namespace; next/*, the database client and the store as a few lines each; `declare module "x";` for every other
+  package) + the machine's own @types/node (/opt/npm-tools/node_modules/@types). It caught a real error before the
+  host did. The plain baseline diff only proves "no new noise"; this proves props and unions. Five minutes to rebuild.
+  (2) A STAND-IN DATABASE: server code that cannot reach a database from here can still be run for real when it takes
+  the database (and the chain, the clock, the bot's "send") as arguments. scripts/fakedb.mjs speaks the part of the
+  client the code uses (select/insert/update/upsert/delete, eq/in/gt/lt/match, order, limit, single) and keeps the
+  tables' own rules (ids, defaults, one row per key, cascade). It found an invitation's list row showing the group's
+  last message; reading the code for cost found a removed message that left its chat marked "new" for ever. What it
+  cannot prove: the real queries. First run on the live database is a step in the launch file.
+  (3) THINK ABOUT WHO ABUSES A FEATURE BEFORE SHOWING IT: a coin card in a stranger's first message is a shill; cards
+  in a coin's room turn it into an ad wall; an alert for a stranger's request is spam delivered to Telegram; message
+  text in an alert sends private words through another company. All four were cut after the first cut, not before.
+  (4) COST OF POLLING: an open chat asking every 2.5 s with a full read was 6+ queries a look. A light read (chat,
+  my row, new messages) is 3, and the full one runs every 8th look or when where I stand changed. Count per WALLET,
+  not per address (phone networks share addresses).
+  (5) PANE: a new site's first request was granted "for one use" and ended the moment HE moved in that tab (the pane
+  was displayed and that tab active: tabs_context says so). Ask with scope "site" (the second ask was granted for
+  good), then work in MY OWN new tab. A hidden pane reports visibilityState "hidden": anything that marks "seen" only
+  while visible stays unseen there, which is correct, not a bug.
+  (6) Market data tickers can carry their own "$" ("$WIF" -> "$$WIF"): write every ticker through one helper.
+  Example data must have FIXED times: an example item stamped `Date.now()` on every read looked new for ever and its
+  pop-up kept firing.
+  (7) CALLING is not built: it needs a voice service (his pick and sign-up; two keys he pastes himself), a web app
+  cannot ring a closed phone (the Telegram alert is the ring), and next.config's Permissions-Policy blocks the
+  microphone on every page today.
+  Still his: which voice service (or none); the alerts bot in @BotFather and its token on the host; "yes" to run the
+  two database files; "go live" for Messages.
+  Then (1:40 - 2:20 pm): he sent a 52 s video with "can you make it like this and even better, grok made one like
+  this" (Grok had turned my copy-paste explanation into a 1920x1080 explainer: lowercase headlines, a green accent,
+  grey placeholder bars for the app). Sent a 48 s 1920x1080 MP4 with sound 21 minutes later and a cleaned second cut
+  three minutes after that (chat + his Downloads video folder, one file). The 2:03 reply run went on underneath it.
+  HOW: scratch vk/v16 = one page on kit.js with its own app-drawing parts in 390 px app units: thread() (bubbles stack
+  from the bottom and push up as each arrives; coin card; "Seen"), psheet() (a sheet sliding up), push() (one screen
+  over another), taps() (one thumb through timed taps), ph() (the phone, with a push-in anchored near its left edge
+  so it never crosses the headline). Left column: a big lowercase headline, then lines where the newest is bright,
+  earlier ones dim and a red bar slides to the current one; section names along the bottom with a progress line under
+  the current one; whip cuts on the 120 BPM bars; music.py gives every tap, key, refusal and message its own sound.
+  The brand red, the mark as people's pictures (as in the app), the app's own wording on every screen.
+  Lessons: (1) RUN THE APP'S OWN RULES ON THE EXAMPLE TEXT before drawing a refusal (tsc on the two rule files into a
+  scratch folder, then node): my first link example had an ending the link rule does not know, so the app would have
+  SENT it, and a cold first message I assumed was refused goes through as a request. (2) Example text on screen: a
+  reserved example domain and an obviously made-up address, never a real-looking scam site. (3) Take a still right
+  after every pop-up message: the first cut had one sitting on a chat bubble for a second. (4) App text at its real
+  size is too small for video: draw the phone 500 px wide on a 1080 frame with 17 px chat text, and push in where
+  the detail is. (5) tsc refuses file arguments when the folder has a tsconfig.json: add --ignoreConfig. (6) When a
+  first cut plays, send it, then fix and send the second with one line saying what changed and which to use.
+  (7) PANE: browser_batch gives up after 50 s (waits between replies = batches of at most 40 s); a navigation wipes
+  window helpers; a temporary aria-label on the dialog's send button, then find() on that label, gives one sure ref.
+
+- Dec 1-3: "make those 15 videos" (his prompt file for the new app) then "send me all of them". Delivered 15 (+ the
+  film in square and 16x9) with a captions file in his posting order, in the chat and in a Downloads folder named in
+  the chat. HOW: one scene library (kit.js helpers + scenes.js: each scene draws in a 1080 box at local time t,
+  so the same scene serves a 12 s cut, a split-screen comparison and the 75 s film, square or wide), a page per video
+  with setFrame(t), render.js = Playwright JPEG q92 frames piped to ffmpeg (~20-30 fps here), sound synthesised per
+  video in numpy (sfx.py Mix + instruments; cuts on 120 BPM bars). Check stills of the busiest moments (still.js +
+  sheet.py) before every full render. Every screen is a drawing with example coins and says so in small print.
+  MISSES: (1) the finished files sat 6 hours because two tool calls waited on approval prompts nobody answered (a Bash
+  line with `rm -f dir/*` asks for approval): no wildcard rm, and send the deliverable BEFORE optional checks.
+  (2) Replies on X went out a minute apart when the rule is 2-4 minutes: read `date -u` before every send, never
+  estimate elapsed time.
+
 - Nov 29 (4 am): a 20-25 s X ad for the new app ("raw, defiant: spent thousands, team betrayed me, shipped it
   myself"; X-Ray, Buy/Sell/Burn, Safe Buy, holder map, Practice). Delivered a finished 24 s 1080x1080 MP4 (Higgsfield
   media link) + a zip (timeline HTML, render.js, music.py, README with captions/VO/capture list).
