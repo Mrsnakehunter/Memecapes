@@ -200,6 +200,34 @@ numbers in here or anywhere in the repo.
   replaced it before sending: check a draft against the numbers BEFORE the read-back; ctrl+a + retype replaces the
   editor's text; read back again. (8) I told him an account was "bigger" before reading its follower count (it was:
   10K). Read first. (9) A link typed at the end of a reply shows as a card, and the post text read back ends before it.
+  Then (11:10 - 11:45 pm, the end-of-day run): counted the day (followers down one; four posts at 1-4 views; 30 replies
+  at about 2 views each, no likes), set the next day's nine scheduled tasks (each time 7-19 minutes off today's), and
+  sent him ONE message: the numbers, the finding below, one 10-second check that is his, the next four post texts.
+  THE FINDING: the replies are not being seen at all. Lessons:
+  (1) OUR OWN LOADS COUNT AS VIEWS. Each post went up by exactly one when I opened it, so "2 views a reply" was my
+  confirm plus my end-of-day scan. Take our own checks off before calling any reach small-but-real.
+  (2) THE PROFILE'S REPLIES TAB SHOWS EACH PARENT POST WITH ITS OWN COUNTS. A parent at 3,000+ views and 13-30 replies
+  with our reply under it at 2 views is the test, and it needs no second account. Read it there every evening.
+  (3) Three times the replies (9 to 30) gave the same views per reply. When a channel shows no outside reach, more
+  volume is not the answer: find out why first, and say so to him in numbers the same night.
+  (4) READ THE PLATFORM'S OWN PAGE BEFORE SAYING HOW IT RANKS THINGS. X's help pages answered the web reader this
+  time (take the address from a search result; a language variant from the results works when the English one is not
+  listed): replies rank higher from paid subscribers (three tiers, the cheapest a few dollars a month) and "lower
+  quality" replies go behind a "Show probable spam" button. A paid tier is his purchase: give him the fact, not a push.
+  (5) A pattern is not proof: views fell on the day the paid tier was refunded, but older posts have had more days to
+  collect views and one post made just before the refund is as low as the rest. Say "it lines up", not "this is why".
+  (6) In a hidden pane a reply's own page shows the reply ALONE (no parent above it, no "Replying to" line): that is
+  not a deleted parent. The replies tab shows the parent.
+  (7) The profile scan skipped two of the day's four posts again: open a post by its id when a text or a count matters.
+  (8) NEW WORDING NEEDS THE OLD WORDING ON FILE: the plan now keeps every posted text by day ("Posted so far"), so the
+  next draft is checked against it without scrolling the profile. The posts with a voice (a joke, a dare) did better
+  than the dry numbers.
+  (9) One ask a message, answerable in one word, with what happens next written into it ("say hidden and I cut the
+  replies to a few a day"). The message goes out BEFORE the notes and the plan tidy-up.
+  (10) List the scheduled tasks before adding the next day's (no doubles); a one-time task takes local time with the
+  zone in brackets and reports the UTC time back: check each against the plan.
+  (11) Found while reading old posts: one of his own older posts names the company differently from the bio and the
+  papers. Not raised at midnight (he cannot edit it and deleting it is his call): it is on the list for the weekly review.
 
 - Dec 1-3: "make those 15 videos" (his prompt file for the new app) then "send me all of them". Delivered 15 (+ the
   film in square and 16x9) with a captions file in his posting order, in the chat and in a Downloads folder named in
