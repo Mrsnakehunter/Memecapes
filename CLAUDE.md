@@ -101,6 +101,40 @@ numbers in here or anywhere in the repo.
 
 ## Task log (newest first): what was asked, what we learned
 
+- Dec 4 (1 - 1:45 am): a Facebook reel link + "do we have a trader skill in Claude". The reel = a creator's "comment
+  for the guide" post: use Claude as a crypto analyst (break a project down, news, bull and bear case, entries and
+  exits, position size, "argue against my trade"). No product behind it. ANSWER: no trading skill was installed (his
+  skills searched: none); the plugin directory has a few community ones (a futures analyzer, a trading calculator):
+  named in a line, not pushed (leverage tools are not what he trades, and none reads the chain).
+  DONE: proposed a skill called `trader` (one SKILL.md, shown as a card for him to save): pin the coin by address,
+  read the app's own X-ray and maker record from a pane tab on the app's address, cross-check the score, write a
+  phone-sized read (the line, who made it, who holds it, the pool, for and against, what would prove it wrong, what
+  is not known), risk arithmetic only on sizes he names. It never trades, signs, picks a size or says buy or sell.
+  FOUND while testing it on live coins (Pit branch `xray-unknown` 91477c6, PREVIEW ONLY, build green, his "go live"):
+  a coin with $1.3k in its pool and no trade in a day sat on the live Gainers list as "+396% in an hour" at a $278k
+  market cap, and its X-ray read "clean 95". Cause 1: the data site's LIST endpoint handed back an old snapshot of
+  that pool (its own single-pool endpoint showed the truth). Cause 2: the other data site did not list the coin at
+  all, so the X-ray knew nothing about its market and took nothing off for that; one pool held 99.94% of the supply
+  and the wallets' sliver read as "spread out". Fixes: no market read and not on a launch curve = a warning that keeps
+  the grade out of "clean" (two unknowns = caution, not risky); the second site's pools are asked once when the first
+  lists nothing; hundreds of trades an hour worth a few dollars each = "likely wallets trading with themselves";
+  supply sitting in a pool or a locker is said as that; every Gainers row is matched against the other site's live
+  numbers and carries them, and a coin that is not trading is left off (lib/discover.ts withLive, 6 checks in
+  scripts/lists.test.mjs; 11 more in xray.test.mjs).
+  Lessons: (1) TEST A SKILL'S DATA PATH ON REAL THINGS BEFORE THE CARD GOES OUT, and check every claim in it against
+  what came back: the first card said a holder count of 20 was "the size of the list" (a guess: it was a true count),
+  and the second pointed at the lists as a second source an hour before they turned out to be the stale one. Three
+  cards for one skill is two too many. (2) A list is not a read: one site's list and its own detail endpoint can
+  disagree about the same pool by 200x; anything shown with a number on it needs a live check from a second source.
+  (3) "Unknown is never clean" holds for the market as well as for holders. (4) FACEBOOK: the web reader is refused
+  (robots); a pane tab reads the whole caption from the page's og:title once he allows the site (he tapped 22 minutes
+  later: send what is already known first, which I did not). The web reader also refuses any address I compose
+  myself, so the app's API is reachable only from a pane tab on the app's own address. (5) propose_skills for a
+  SKILL.md-only skill; a later change to a SAVED skill goes as edits, so get the text right before the first card.
+  (6) Before writing a scoring rule, look at what the same data says for a healthy coin (the tiny-trades rule uses a
+  whole day's volume over ONE hour's trades, so "under $X a trade" is always true and a busy real coin is untouched).
+  Still his: save the card; "go live" for the fix.
+
 - Dec 3 (12:35 - 2 pm): "is there any tech we can use to link telegrams or do we have private messaging or dm's or
   can we make group chats and calling ?", then "go ahead and start working on all of the dm and group chat and stuff",
   then (mid-build) "explain to me everything we just built" and "explain it so i can send to someone in one copy paste
