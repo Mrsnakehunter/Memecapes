@@ -176,6 +176,30 @@ numbers in here or anywhere in the repo.
   first cut plays, send it, then fix and send the second with one line saying what changed and which to use.
   (7) PANE: browser_batch gives up after 50 s (waits between replies = batches of at most 40 s); a navigation wipes
   window helpers; a temporary aria-label on the dialog's send button, then find() on that label, gives one sure ref.
+  Then (7 - 10 pm): the browser pane was CLOSED when the 7:02 reply run and the 8:41 post came due. Not reopened
+  (his rule): told him each time in one line what was owed and asked for "go". He said "Go" at 9:23; the owed post
+  went out a minute later (a QUOTE post: the post's repost button > the menu item whose text is Quote > wait for the
+  dialog's editor), its link to him at once, then the owed reply run (8 replies in 27 minutes, links in one message).
+  Lessons: (1) FRESH REAL POSTS AT NIGHT: the live search is nine-tenths call-channel shills; adding -filter:hashtags
+  and minus words (-MC -CA -DM -TG -VIP -gem -alpha) to -filter:replies -filter:links makes 25 results span 15+
+  minutes instead of 4, and a JS pass drops tickers, addresses and off-topic posts. Search words with another
+  meaning ("trenches", "jeets", "bundled", "rugged") bring non-crypto posts and slurs: leave them out. (2) A CLICK
+  ON SEND THAT BRINGS NO TOAST: read the dialog before anything else and never click again blind. Here the author
+  had deleted the post during my 2-minute wait and X said so in a banner inside the dialog; nothing had gone out.
+  So do the wait BEFORE opening the reply box. (3) On a post's own page the first time element in a quote post's
+  article can be the QUOTED post's: take a post's age from the search result. (4) Seven facts and eight replies:
+  when every fact has been used in a run, the next reply is a counterpoint with no number, not a third wording of
+  the same stat. (5) A lossy check is not a check: one scroll-and-collect pass over the profile missed posts that
+  were there (the list is virtualised); confirm each post by its own id, and the day's own posts on the Posts tab.
+  The 9:58 run followed at once (8 more, 9:58 - 10:22 pm; its prompt read from the task list, since a queued task
+  is only delivered when the running turn ends). (6) READ THE WHOLE POST, AND WHAT IT QUOTES, BEFORE TYPING: the
+  search card cuts text off. One "critique" ended in a contract address, one lament ended "Live on" a launchpad
+  (both coin ads), and an "exit liquidity" post was about a bond market. Filter on the full text and on 0x + 40 hex
+  as well as base58. Skip accusations against a named person and "what will 100x" bait farms. (7) Twice I typed a
+  line the approved numbers do not back ("nearly a third" for 3 in 10; a claim about what happened after) and
+  replaced it before sending: check a draft against the numbers BEFORE the read-back; ctrl+a + retype replaces the
+  editor's text; read back again. (8) I told him an account was "bigger" before reading its follower count (it was:
+  10K). Read first. (9) A link typed at the end of a reply shows as a card, and the post text read back ends before it.
 
 - Dec 1-3: "make those 15 videos" (his prompt file for the new app) then "send me all of them". Delivered 15 (+ the
   film in square and 16x9) with a captions file in his posting order, in the chat and in a Downloads folder named in
