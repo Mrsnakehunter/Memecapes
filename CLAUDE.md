@@ -140,6 +140,37 @@ numbers in here or anywhere in the repo.
   without looking at the profile. Lesson: an account's status (badge, plan, phone, bio) is read off its own page at
   the moment it is stated, never off an old note; and when a later look contradicts what I told him, say so in the
   next message in one line, with what it changes (here: the day's reply views become the test of whether it helps).
+  Then (10:19 - 10:50 am, the scheduled reply run): six bigger accounts (90K to 424K followers) checked and added to
+  the plan's watch list in nine minutes, three replies sent 2:17 and 2:18 apart, links to him in one message.
+  THE FIND: X is not listing the account's replies under the posts they answer. Seen from the account's own session:
+  a 242K-follower post said "3 replies" and listed two (one posted six minutes AFTER ours), not ours; a post whose
+  only reply was ours said "1 reply" and listed none; an older post listed everyone else's replies and, after its
+  "Show probable spam" button was opened, still not ours. The reply's own page and the profile's replies tab show
+  it, so those two prove nothing. That is why every reply sat at 1-2 views whatever the size of the post above it.
+  Lessons:
+  (1) I ASKED HIM THREE TIMES FOR A CHECK I COULD RUN MYSELF. Before asking him to look at something from another
+  account or device, look for the page that answers it from mine: here the PARENT post's own page (scroll to
+  "Discover more", collect the cell texts and the article links, look for the reply's id and for a "Show" button).
+  (2) An account's size is not reach. Read the replies already under one of its posts: real sentences from different
+  people at 70-400 views each = a thread people open; one-liners at 1-14 views each = a reply farm, whatever the
+  follower count. A profile's bio link says who is a competitor's partner (a referral link) or staff.
+  (3) Read to the last line: two "hot take" posts from two accounts were the same paid campaign, each ending in the
+  same referral link, one with a contract address under it. The search card showed only the discussion part.
+  (4) Posts with reach in their first minutes: a live search with min_faves:N lists the newest posts that already
+  have N likes; or read the view count out of each search card's aria-label and sort by it. min_replies finds
+  little. A big account's post with thousands of views and one or two replies is the best seat there is, if the
+  reply is shown at all.
+  (5) I typed one post address with an id I had made up (the page did not exist; nothing came of it). An address is
+  copied off a page, never composed. One handle typed from memory did not load either.
+  (6) My sense of time was off again, the other way: I thought nine minutes had gone when five and a half had. Put
+  `new Date().toISOString()` in every JS result and read it; the id's own clock for the gap between sends.
+  (7) When a find changes the plan and the run's own rule already allows the smaller thing ("fewer good replies beat
+  eight weak ones"), say the default I am taking and the one word that changes it; don't rewrite the day's scheduled
+  tasks without his word. A scheduled run can also send one phone notice (PushNotification, one line): used once,
+  for the find, after the message with the links.
+  (8) Dec 3's note that a reply's own page shows it alone in a hidden pane did not hold today (the parent showed
+  above it): a single odd render is not a rule; check twice before writing one down.
+  Still his: "pause" (no replies for a few days) or let the two-a-run test go on; the earlier list is unchanged.
 
 - Dec 3 (12:35 - 2 pm): "is there any tech we can use to link telegrams or do we have private messaging or dm's or
   can we make group chats and calling ?", then "go ahead and start working on all of the dm and group chat and stuff",
