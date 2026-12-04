@@ -134,6 +134,12 @@ numbers in here or anywhere in the repo.
   (6) Before writing a scoring rule, look at what the same data says for a healthy coin (the tiny-trades rule uses a
   whole day's volume over ONE hour's trades, so "under $X a trade" is always true and a busy real coin is untouched).
   Still his: save the card; "go live" for the fix.
+  Then (9:05 am, the scheduled morning post): posted on time, one copy, link to him within the minute. SEEN on the
+  profile right after: a blue "Verified account" check, and the post's toast offered an hour to edit (both paid-tier
+  signs). The night before I had told him the account had NO paid tier, from a three-day-old line in my own plan,
+  without looking at the profile. Lesson: an account's status (badge, plan, phone, bio) is read off its own page at
+  the moment it is stated, never off an old note; and when a later look contradicts what I told him, say so in the
+  next message in one line, with what it changes (here: the day's reply views become the test of whether it helps).
 
 - Dec 3 (12:35 - 2 pm): "is there any tech we can use to link telegrams or do we have private messaging or dm's or
   can we make group chats and calling ?", then "go ahead and start working on all of the dm and group chat and stuff",
